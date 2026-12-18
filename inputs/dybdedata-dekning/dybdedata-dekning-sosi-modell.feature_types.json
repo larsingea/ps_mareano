@@ -39,7 +39,7 @@
       {
         "cardinality": "1",
         "description": "Dataeier, dvs. aktøren som har samlet inn dataene.",
-        "name": "dataOwner",
+        "name": "eier",
         "type": "CharacterString"
       },
       {
@@ -133,10 +133,11 @@
         "type": "Boolean"
       },
       {
-        "cardinality": "0..1",
+        "cardinality": "1",
         "description": "Finansiør av oppmålingen.",
         "name": "financier",
-        "type": "CharacterString"
+        "type": "",
+        "valueDomain": {}
       },
       {
         "cardinality": "1",
@@ -152,6 +153,55 @@
       }
     ],
     "description": "Område som er dybdekartlagt/sjømålt i ett oppmålingsoppdrag (tokt eller datasett), med vedvarende ID.",
-    "name": "SurveyCoverage"
+    "name": "Dekningsoversikt"
+  },
+  {
+    "kind": "codelist",
+    "name": "SurveyMethod",
+    "description": "Kartleggingsmetoder for sjømåling.",
+    "valueDomain": {
+      "asDictionary": "false",
+      "codeList": "",
+      "definition": "Kartleggingsmetoder for sjømåling.",
+      "kind": "codelist",
+      "listedValues": [
+        {
+          "description": "Moderne multistråleekkolodd.",
+          "title": "multibeam",
+          "value": "multibeam"
+        },
+        {
+          "description": "Enkeltstråleekkolodd.",
+          "title": "singlebeam",
+          "value": "singlebeam"
+        }
+      ]
+    }
+  },
+  {
+    "kind": "datatype",
+    "name": "Identifikasjon",
+    "description": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+    "attributes": [
+      {
+        "cardinality": "1",
+        "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId.",
+        "name": "lokalId",
+        "type": "CharacterString"
+      },
+      {
+        "cardinality": "1",
+        "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no",
+        "name": "navnerom",
+        "type": "CharacterString"
+      },
+      {
+        "cardinality": "0..1",
+        "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)",
+        "name": "versjonId",
+        "type": "CharacterString"
+      }
+    ],
+    "standardType": "Identifikasjon"
   }
 ]
