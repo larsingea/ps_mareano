@@ -1,0 +1,1 @@
+Datasettet oppdateres kontinuerlig. Nye oppmålingsoppdrag legges til etter hvert som nye sjømålinger blir tilgjengelige hos Kartverket, og hvert polygon beholder sin unike og vedvarende ID.
