@@ -13,3 +13,4 @@ scopes:
   description: UML-applikasjonsskjema DybdedataDekning-20240501 fra SOSI-modellregisteret (Kartverket, status utkast).
   package: EAPK_C04F8AFA_21F9_4454_B941_ABB1D2C78492
   package_name: DybdedataDekning-20240501
+  ea_diagrams: true
