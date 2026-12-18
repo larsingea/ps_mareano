@@ -203,5 +203,27 @@
       }
     ],
     "standardType": "Identifikasjon"
+  },
+  {
+    "kind": "codelist",
+    "name": "Financierer",
+    "description": "Den som finansiere løsningen",
+    "valueDomain": {
+      "kind": "codelist",
+      "listedValues": [
+        {
+          "value": "mareano",
+          "label": "Mareano",
+          "description": "Maraeno-prosjektet"
+        },
+        {
+          "value": "annet",
+          "label": "Andre",
+          "description": "Andre typer finansiering"
+        }
+      ],
+      "asDictionary": "false",
+      "definition": "Den som finansiere løsningen"
+    }
   }
 ]
