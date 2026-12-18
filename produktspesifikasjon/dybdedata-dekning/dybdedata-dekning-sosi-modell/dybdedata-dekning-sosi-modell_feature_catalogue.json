@@ -39,7 +39,7 @@
       {
         "cardinality": "1",
         "description": "Dataeier, dvs. aktøren som har samlet inn dataene.",
-        "name": "dataOwner",
+        "name": "eier",
         "type": "CharacterString"
       },
       {
@@ -91,12 +91,12 @@
           "listedValues": [
             {
               "description": "Moderne multistråleekkolodd.",
-              "title": "multibeam",
+              "label": "multibeam",
               "value": "multibeam"
             },
             {
               "description": "Enkeltstråleekkolodd.",
-              "title": "singlebeam",
+              "label": "singlebeam",
               "value": "singlebeam"
             }
           ]
@@ -136,7 +136,25 @@
         "cardinality": "0..1",
         "description": "Finansiør av oppmålingen.",
         "name": "financier",
-        "type": "CharacterString"
+        "type": "Financierer",
+        "valueDomain": {
+          "asDictionary": "false",
+          "codeList": "",
+          "definition": "Den som har finansiert oppmålingen.",
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "description": "MAREANO-programmet.",
+              "label": "Mareano",
+              "value": "Mareano"
+            },
+            {
+              "description": "Andre typer finansiering.",
+              "label": "Andre",
+              "value": "annet"
+            }
+          ]
+        }
       },
       {
         "cardinality": "1",
@@ -152,6 +170,6 @@
       }
     ],
     "description": "Område som er dybdekartlagt/sjømålt i ett oppmålingsoppdrag (tokt eller datasett), med vedvarende ID.",
-    "name": "SurveyCoverage"
+    "name": "Dekningsoversikt"
   }
 ]

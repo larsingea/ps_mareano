@@ -8,7 +8,7 @@
 
 <a href="dybdedata-dekning-sosi-modell_feature_catalogue.png" title="Klikk for stor visning"><img src="dybdedata-dekning-sosi-modell_feature_catalogue.png" alt="Datamodell Dybdedata dekning - SOSI-modell" style="max-width: 100%; height: auto;" /></a>
 
-#### SurveyCoverage
+#### Dekningsoversikt
 
 Område som er dybdekartlagt/sjømålt i ett oppmålingsoppdrag (tokt eller datasett), med vedvarende ID.
 
@@ -55,7 +55,7 @@ Egenskaper
       <td>0..1</td>
     </tr>
     <tr>
-      <td>data<wbr />Owner</td>
+      <td>eier</td>
       <td>Dataeier, dvs. aktøren som har samlet inn dataene.</td>
       <td>Character<wbr />String</td>
       <td>1</td>
@@ -135,7 +135,7 @@ Egenskaper
     <tr>
       <td>financier</td>
       <td>Finansiør av oppmålingen.</td>
-      <td>Character<wbr />String</td>
+      <td><a href="#kodeliste-financierer">Financierer</a><br />(kodeliste)</td>
       <td>0..1</td>
     </tr>
     <tr>
@@ -193,6 +193,49 @@ Koder
     <tr>
       <td>singlebeam</td>
       <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+#### <a id="kodeliste-financierer"></a>«CodeList» Financierer
+
+**Definisjon:** Den som har finansiert oppmålingen.
+
+Profilparametre i tagged values
+
+<table class="feature-attribute-table">
+  <colgroup>
+    <col style="width: 35%;" />
+    <col style="width: 65%;" />
+  </colgroup>
+  <tbody>
+    <tr>
+      <th scope="row">asDictionary</th>
+      <td>false</td>
+    </tr>
+  </tbody>
+</table>
+
+Koder
+
+<table class="code-list-table">
+  <thead>
+    <tr>
+      <th>Kodenavn:</th>
+      <th>Definisjon:</th>
+      <th>Kodeverdi:</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mareano</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>annet</td>
+      <td>Andre</td>
       <td></td>
     </tr>
   </tbody>
