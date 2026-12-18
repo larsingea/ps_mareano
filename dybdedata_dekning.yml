@@ -7,3 +7,9 @@ scopes:
   url: inputs/dybdedata-dekning/hybasapi-atgcp1-prod-kartverket-cloud.feature_types.json
   generator: custom
   description: OGC API-Features fra Kartverket
+- name: Dybdedata dekning - SOSI-modellregister
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/DybdedataDekning-20240501.xml
+  generator: xmi
+  description: UML-applikasjonsskjema DybdedataDekning-20240501 fra SOSI-modellregisteret (Kartverket, status utkast).
+  package: EAPK_C04F8AFA_21F9_4454_B941_ABB1D2C78492
+  package_name: DybdedataDekning-20240501
