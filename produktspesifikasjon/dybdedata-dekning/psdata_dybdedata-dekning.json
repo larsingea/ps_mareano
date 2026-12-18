@@ -118,9 +118,9 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Dybdedata dekning - SOSI-modellregister",
+        "scopeIdentification": "Dybdedata dekning - SOSI-modell",
         "level": "dataset",
-        "levelDescription": "UML-applikasjonsskjema DybdedataDekning-20240501 fra SOSI-modellregisteret (Kartverket, status utkast)."
+        "levelDescription": "Egendefinert UML-datamodell etter SOSI-reglene, med samme objekttyper og egenskaper som OGC API-modellen og SOSI-standardtypen Identifikasjon."
       }
     }
   ],
@@ -261,7 +261,7 @@
     "om_produktet": 274,
     "formaal": 13,
     "bruksomraade": 85,
-    "omfang": 40,
+    "omfang": 48,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 42,
@@ -271,7 +271,7 @@
     "leveranse": 35,
     "metadata": 15,
     "tilleggsinformasjon": 4,
-    "datamodell": 204
+    "datamodell": 563
   },
   "specificationContact": "Kartverket kundesenter, Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
