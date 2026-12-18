@@ -24,7 +24,7 @@ Nordsjøen, Barentshavet, Havområde, Hav, Sjømåling, MAREANO, Norge, Svalbard
 ## Om spesifikasjonen
 Denne produktspesifikasjonen beskriver datasettet *Dybdedata - dekning* fra Kartverket. Spesifikasjonen er utarbeidet etter ISO 19131 og SOSI-metoden.
 
-Spesifikasjonen bygger på metadata i Geonorge (kartkatalogen), datamodellen fra Kartverkets OGC API Features-tjeneste og UML-applikasjonsskjemaet DybdedataDekning-20240501 i SOSI-modellregisteret.
+Spesifikasjonen bygger på metadata i Geonorge (kartkatalogen) og datamodellen fra Kartverkets OGC API Features-tjeneste. I tillegg inneholder den en egendefinert UML-datamodell som er tilpasset SOSI-reglene for UML-modellering.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 18.12.2026<br>
@@ -75,10 +75,10 @@ Datasettet kan også benyttes til kart, presentasjoner, ulike analyser eller som
 ## Omfang
 Spesifikasjonen dekker alle registrerte oppmålingsoppdrag (sjømålinger) i norske sjøområder, slik de er tilgjengelige hos Kartverket. Den geografiske utstrekningen er omtrent 56°–86° N og 14° V–40° Ø, og inkluderer blant annet Nordsjøen, Barentshavet og farvannene rundt Svalbard.
 
-Spesifikasjonen har to omfang:
+Spesifikasjonen har to omfang med samme innhold:
 
-- **Hybasapi.atgcp1-prod.kartverket.cloud** – datamodellen slik den leveres fra Kartverkets OGC API Features-tjeneste (samlingen *surveys*).
-- **Dybdedata dekning - SOSI-modellregister** – UML-applikasjonsskjemaet DybdedataDekning-20240501 i SOSI-modellregisteret.
+- **Hybasapi.atgcp1-prod.kartverket.cloud** – datamodellen slik den leveres fra Kartverkets OGC API Features-tjeneste (samlingen *surveys*), med tjenestens egenskapsnavn.
+- **Dybdedata dekning - SOSI-modell** – en egendefinert UML-datamodell med de samme objekttypene og egenskapene, tilpasset SOSI-reglene for UML-modellering og med SOSI-standardtypen Identifikasjon.
 
 Selve dybdedataene (rådata og terrengmodeller) inngår ikke. De forvaltes som egne datasett.
 ### Hele datasettet
@@ -93,20 +93,23 @@ Selve dybdedataene (rådata og terrengmodeller) inngår ikke. De forvaltes som e
 
 **Nivåbeskrivelse**: OGC API-Features fra Kartverket
 
-### Dybdedata dekning - SOSI-modellregister
+### Dybdedata dekning - SOSI-modell
 
 **Nivå**: dataset
 
-**Nivåbeskrivelse**: UML-applikasjonsskjema DybdedataDekning-20240501 fra SOSI-modellregisteret (Kartverket, status utkast).
+**Nivåbeskrivelse**: Egendefinert UML-datamodell etter SOSI-reglene, med samme objekttyper og egenskaper som OGC API-modellen og SOSI-standardtypen Identifikasjon.
 
 ## Datainnhold og struktur
 
 
 
 ### Datamodell
-Datamodellen beskriver dekningsområdene for sjømåling. Hvert oppmålingsoppdrag er modellert som én objekttype med flategeometri og egenskaper for identifikasjon, tid, dataeier, utstyr, metode, spesifikasjon, oppløsning og kvalitet.
+Datamodellen beskriver dekningsområdene for sjømåling. Hvert oppmålingsoppdrag er modellert som én objekttype, SurveyCoverage, med flategeometri og egenskaper for identifikasjon, tid, dataeier, utstyr, metode, spesifikasjon, oppløsning og kvalitet. Definisjonene er hentet fra produktarket for Dybdedata - dekning på Geonorge.
 
-Egenskapsnavnene følger navnene i Kartverkets OGC API Features-tjeneste. Definisjonene er hentet fra produktarket for Dybdedata - dekning på Geonorge. UML-applikasjonsskjemaet DybdedataDekning-20240501 fra SOSI-modellregisteret er tatt med som eget omfang.
+Modellen finnes i to varianter:
+
+- **OGC API-modellen** bruker egenskapsnavnene slik de leveres fra Kartverkets OGC API Features-tjeneste (for eksempel *survey_id* og *data_quality*).
+- **SOSI-modellen** følger SOSI-reglene for UML-modellering. Egenskapsnavnene er skrevet i lowerCamelCase (for eksempel *dataQuality*), og *survey_id* er erstattet av SOSI-standardtypen *Identifikasjon*, der lokalId er oppdragets UUID og navnerom er <https://data.geonorge.no/sosi/dybdedata>.
 
 
 
@@ -125,15 +128,15 @@ Egenskapsnavnene følger navnene i Kartverkets OGC API Features-tjeneste. Defini
 
 ➡️ [Se full datamodell for omfang "Hybasapi.atgcp1-prod.kartverket.cloud" (diagram per pakke og objektkatalog)](hybasapi-atgcp1-prod-kartverket-cloud/objektkatalog.html)
 
-### Datamodell - Dybdedata dekning - SOSI-modellregister
+### Datamodell - Dybdedata dekning - SOSI-modell
 
 
 
-<a href="dybdedata-dekning-sosi-modellregister/dybdedata-dekning-sosi-modellregister_feature_catalogue.png" title="Klikk for stor visning"><img src="dybdedata-dekning-sosi-modellregister/dybdedata-dekning-sosi-modellregister_feature_catalogue.png" alt="Datamodell Dybdedata dekning - SOSI-modellregister" style="max-width: 100%; height: auto;" /></a>
+<a href="dybdedata-dekning-sosi-modell/dybdedata-dekning-sosi-modell_feature_catalogue.png" title="Klikk for stor visning"><img src="dybdedata-dekning-sosi-modell/dybdedata-dekning-sosi-modell_feature_catalogue.png" alt="Datamodell Dybdedata dekning - SOSI-modell" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Dybdedata dekning - SOSI-modellregister" (diagram per pakke og objektkatalog)](dybdedata-dekning-sosi-modellregister/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Dybdedata dekning - SOSI-modell" (diagram per pakke og objektkatalog)](dybdedata-dekning-sosi-modell/objektkatalog.html)
 
 ## Datakvalitet
 Kvaliteten på dybdedataene varierer med innsamlingstidspunkt, aktør og utstyr. Nyere data regnes generelt for å ha høyere kvalitet.
