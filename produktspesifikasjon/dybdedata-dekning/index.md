@@ -37,7 +37,7 @@ Datasettet viser en oversikt over hvilke norske sjøområder som har blitt dybde
 
 Dybdedataene er samlet inn over en lang tidsperiode, av ulike aktører og med ulikt utstyr. Egenskapene gir blant annet måleår, kartleggingsmetode, dataeier, dybdesensor/ekkolodd, spesifikasjon, oppløsning og kvalitetskategori.
 
-Innholdet er basert på dybdedata som er tilgjengelige hos Kartverket. Mer detaljerte dybdedata enn det som er fritt tilgjengelig på Geonorge kan være grladert og må bestilles fra Kartverket.
+Innholdet er basert på dybdedata som er tilgjengelige hos Kartverket. Mer detaljerte dybdedata enn det som er fritt tilgjengelig på Geonorge kan være gradert og må bestilles fra Kartverket.
 
 > **Romlig representasjonstype:** Vektor<br>
 > **Unik identifikator:** <https://data.geonorge.no/sosi/dybdedata/dybdedata_dekning_sjomaling><br>
