@@ -30,10 +30,10 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
-  class SurveyCoverage <<featureType>> {
+  class Dekningsoversikt <<featureType>> {
     + area [1] : GM_Surface
     + identifikasjon [1] : Identifikasjon
-    + dataOwner [1] : CharacterString
+    + eier [1] : CharacterString
     + year [1] : Integer
     + dateStart [0..1] : Date
     + dateEnd [0..1] : Date
@@ -46,7 +46,7 @@ package "Objekttyper" {
     + qualitySpecification [0..1] : CharacterString
     + resolution [0..1] : CharacterString
     + modeled [0..1] : Boolean
-    + financier [0..1] : CharacterString
+    + financier [0..1] : Financierer
     + dataQuality [1] : Integer
     + targetResolution [0..1] : CharacterString
   }
