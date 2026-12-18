@@ -1,3 +1,6 @@
-Datamodellen beskriver dekningsområdene for sjømåling. Hvert oppmålingsoppdrag er modellert som én objekttype med flategeometri og egenskaper for identifikasjon, tid, dataeier, utstyr, metode, spesifikasjon, oppløsning og kvalitet.
+Datamodellen beskriver dekningsområdene for sjømåling. Hvert oppmålingsoppdrag er modellert som én objekttype, SurveyCoverage, med flategeometri og egenskaper for identifikasjon, tid, dataeier, utstyr, metode, spesifikasjon, oppløsning og kvalitet. Definisjonene er hentet fra produktarket for Dybdedata - dekning på Geonorge.
 
-Egenskapsnavnene følger navnene i Kartverkets OGC API Features-tjeneste. Definisjonene er hentet fra produktarket for Dybdedata - dekning på Geonorge. UML-applikasjonsskjemaet DybdedataDekning-20240501 fra SOSI-modellregisteret er tatt med som eget omfang.
+Modellen finnes i to varianter:
+
+- **OGC API-modellen** bruker egenskapsnavnene slik de leveres fra Kartverkets OGC API Features-tjeneste (for eksempel *survey_id* og *data_quality*).
+- **SOSI-modellen** følger SOSI-reglene for UML-modellering. Egenskapsnavnene er skrevet i lowerCamelCase (for eksempel *dataQuality*), og *survey_id* er erstattet av SOSI-standardtypen *Identifikasjon*, der lokalId er oppdragets UUID og navnerom er https://data.geonorge.no/sosi/dybdedata.
