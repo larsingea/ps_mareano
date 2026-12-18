@@ -4,6 +4,6 @@ product_slug: dybdedata_dekning
 updated: '2026-12-18'
 scopes:
 - name: Hybasapi.atgcp1-prod.kartverket.cloud
-  url: https://hybasapi.atgcp1-prod.kartverket.cloud/
-  generator: ogc_feature_api
+  url: inputs/dybdedata-dekning/hybasapi-atgcp1-prod-kartverket-cloud.feature_types.json
+  generator: custom
   description: OGC API-Features fra Kartverket
